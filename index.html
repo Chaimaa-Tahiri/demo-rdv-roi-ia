@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prépa RDV & ROI · préparer un rendez-vous commercial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--ink:#16213a;--mut:#5d6b82;--line:#dfe5ee;--brand:#2f5d94;--brand2:#16213a;--soft:#e8eff8;--ok:#1f7a4d;--okbg:#e2f4ea;--warn:#a15c07;--warnbg:#fdf1dc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.5 Manrope,system-ui,sans-serif}
+header{background:var(--brand2);color:#fff;padding:22px 5% 18px}
+header small{color:#a9c1e0;letter-spacing:.1em;font-size:11.5px;font-weight:700}
+h1{margin:4px 0 2px;font-size:27px;font-weight:800}
+header p{margin:0;color:#cbd8ea}
+main{max-width:1240px;margin:auto;padding:18px 16px 40px}
+h2{font-size:16px;margin:0 0 10px;font-weight:800}
+h3{font-size:12px;margin:14px 0 6px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.disclaimer{background:var(--warnbg);color:#6f3f04;border:1px solid #f1d29a;border-radius:10px;padding:9px 14px;margin-bottom:14px;font-size:13.5px}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.steps div{flex:1;min-width:150px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;color:var(--mut)}
+.steps b{display:block;color:var(--ink)}
+.accounts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:14px}
+.acc{background:#fff;border:2px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.acc.on{border-color:var(--brand);background:var(--soft)}
+.acc b{display:block;font-size:15px}
+.acc span{font-size:12.5px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:950px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+ul{margin:4px 0;padding-left:18px}
+li{margin:3px 0}
+.sig{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;margin:0 6px 6px 0;background:var(--soft);color:var(--brand)}
+.obj{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0}
+.obj summary{cursor:pointer;font-weight:700;font-size:13.5px}
+.obj p{margin:6px 0 2px;font-size:13.5px;color:#334155}
+.people{width:100%;border-collapse:collapse}
+.people td,.people th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);font-size:13px;vertical-align:top}
+.people th{color:var(--mut);font-size:12px}
+label.f{display:grid;grid-template-columns:1fr 120px;gap:8px;align-items:center;font-size:13.5px;margin:6px 0}
+label.f input{font:inherit;padding:6px 8px;border:1px solid #c9d3e1;border-radius:8px;width:100%;text-align:right}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.res div{background:var(--soft);border-radius:10px;padding:10px 12px}
+.res small{color:var(--mut);font-weight:600;font-size:12px}
+.res b{display:block;font-size:21px;font-weight:800}
+.res .good b{color:var(--ok)}
+textarea{width:100%;min-height:260px;font:13.5px/1.5 Manrope,system-ui,sans-serif;padding:10px 12px;border:1px solid #c9d3e1;border-radius:10px;color:var(--ink)}
+button{font:inherit;font-weight:700;background:var(--brand);color:#fff;border:0;border-radius:8px;padding:8px 13px;cursor:pointer}
+button.sec{background:#e3e9f2;color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;margin:4px 0;cursor:pointer}
+.chk input{margin-top:3px}
+.note{font-size:12.5px;color:var(--mut)}
+footer{font-size:12.5px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header>
+<small>PROJET PERSONNEL · CHAIMAA TAHIRI</small>
+<h1>Prépa RDV &amp; ROI</h1>
+<p>Démonstrateur : préparer un rendez-vous commercial en 10 minutes, chiffrer la valeur pour le client et envoyer un suivi personnalisé</p>
+</header>
+<main>
+<div class="disclaimer"><b>Démonstration.</b> L'éditeur (« Kalyo », SaaS fictif de gestion des notes de frais), les entreprises, les contacts et les chiffres sont <b>fictifs</b>. Ici, la fiche est construite par des règles à partir de signaux saisis à la main ; en poste, une IA la préparerait à partir du CRM et de sources publiques, et le commercial la relirait avant le rendez-vous.</div>
+
+<div class="steps">
+ <div><b>1 · Compte</b>Choisir le prospect</div>
+ <div><b>2 · Fiche RDV</b>Contexte, signaux, interlocuteurs</div>
+ <div><b>3 · Découverte</b>Questions et objections</div>
+ <div><b>4 · ROI</b>Chiffrer le gain pour le client</div>
+ <div><b>5 · Suivi</b>E-mail relu avant envoi</div>
+</div>
+
+<h2>1 · Choisissez le compte à rencontrer</h2>
+<div class="accounts" id="accounts"></div>
+
+<div class="grid">
+ <div>
+  <div class="card" id="brief"></div>
+  <div class="card" id="disco"></div>
+ </div>
+ <div>
+  <div class="card">
+   <h2>4 · Calculateur de ROI</h2>
+   <p class="note" style="margin-top:0">Pré-rempli avec les ordres de grandeur du compte : ajustez-les avec le client pendant le rendez-vous.</p>
+   <div id="roiForm"></div>
+   <div class="res" id="roiRes"></div>
+   <p class="note" id="roiNote"></p>
+  </div>
+  <div class="card">
+   <h2>5 · E-mail de suivi</h2>
+   <p class="note" style="margin-top:0">Cochez ce qui a été validé pendant le rendez-vous : le brouillon se met à jour. Rien n'est envoyé depuis la démo.</p>
+   <div id="checks"></div>
+   <textarea id="mail" aria-label="Brouillon de l'e-mail de suivi"></textarea>
+   <div class="row"><button id="copy">Copier l'e-mail</button><button class="sec" id="regen">Régénérer le brouillon</button><span id="msg" style="font-weight:700;color:var(--ok)"></span></div>
+  </div>
+ </div>
+</div>
+<footer>Prépa RDV &amp; ROI · démonstrateur conçu et réalisé par Chaimaa Tahiri. Données fictives, aucune donnée client.</footer>
+</main>
+
+<script>
+const ACC=[
+ {id:'batilia',co:'Batilia Construction',sector:'BTP',size:850,city:'Lyon',
+  ctx:"Entreprise de construction avec 12 agences régionales. Beaucoup de collaborateurs sur chantier qui avancent des frais (carburant, repas, petit matériel).",
+  signals:['12 agences régionales','Nouveau DAF depuis 3 mois','Recrute 2 comptables'],
+  pains:["Notes de frais papier envoyées en fin de mois depuis les chantiers","Saisie manuelle par la comptabilité, déjà en sous-effectif","Peu de visibilité sur les dépenses par chantier"],
+  people:[['Claire Devaux','DAF (nouvelle)','Décideuse','Veut des résultats rapides à son arrivée'],['Marc Olivier','Responsable comptable','Utilisateur clé','Champion probable : c\'est son équipe qui saisit'],['Yanis Ferrand','DSI','Validation technique','Intégration avec le logiciel comptable']],
+  roi:{users:420,notes:2,min:25,ctrl:10,rate:38,price:6},
+  hook:"votre arrivée récente à la direction financière et les deux postes de comptable que vous cherchez à pourvoir"},
+ {id:'azura',co:'Groupe Hôtelier Azura',sector:'Hôtellerie',size:1300,city:'Nice',
+  ctx:"Groupe de 18 hôtels. Les équipes commerciales et les directeurs d'hôtel voyagent souvent ; les dépenses sont refacturées par établissement.",
+  signals:['18 hôtels','Ouverture de 3 hôtels en 2027','Projet de passage à un nouvel ERP'],
+  pains:["Ventilation des frais par hôtel faite à la main","Délais de remboursement qui pèsent sur les collaborateurs","Contrôle des dépenses difficile avec la croissance"],
+  people:[['Nadia Benali','Directrice administrative et financière','Décideuse','Priorité au projet ERP'],['Thomas Royer','Contrôleur de gestion','Influenceur','Veut une ventilation fiable par hôtel'],['Inès Caron','Responsable RH','Utilisatrice','Satisfaction des collaborateurs']],
+  roi:{users:260,notes:3,min:20,ctrl:8,rate:40,price:6},
+  hook:"l'ouverture de vos trois nouveaux hôtels et votre projet de changement d'ERP"},
+ {id:'ardent',co:'Cabinet Ardent Conseil',sector:'Conseil',size:140,city:'Paris',
+  ctx:"Cabinet de conseil en croissance, consultants souvent en déplacement chez les clients. Les frais sont refacturés aux clients.",
+  signals:['Levée de fonds annoncée','+30 consultants en 2026','Refacturation des frais aux clients'],
+  pains:["Frais oubliés et donc non refacturés aux clients","Consultants qui perdent du temps sur leurs justificatifs","Fin de mois chargée pour l'office manager"],
+  people:[['Julien Arnaud','Associé fondateur','Décideur','Sensible au chiffre d\'affaires récupéré'],['Sarah Lemaire','Office manager','Utilisatrice clé','Champion probable']],
+  roi:{users:110,notes:3,min:20,ctrl:12,rate:45,price:7},
+  hook:"votre levée de fonds et l'arrivée de 30 nouveaux consultants"},
+ {id:'cassiopee',co:'Librairies Cassiopée',sector:'Commerce',size:190,city:'Bordeaux',
+  ctx:"Réseau de 9 librairies indépendantes. Peu de déplacements, mais des achats fréquents en magasin payés par les responsables.",
+  signals:['9 magasins','Rachat d\'un concurrent','Comptabilité externalisée'],
+  pains:["Tickets de caisse perdus ou illisibles","Échanges nombreux avec l'expert-comptable","Pas de règles claires sur les dépenses autorisées"],
+  people:[['Hélène Marchal','Directrice générale','Décideuse','Budget serré'],['Paul Girard','Responsable des magasins','Utilisateur','Veut un outil simple sur mobile']],
+  roi:{users:35,notes:2,min:15,ctrl:10,rate:35,price:6},
+  hook:"le rachat récent qui agrandit votre réseau de magasins"}
+];
+const OBJ=[
+ ["« On a déjà un tableur qui fonctionne. »","Demander combien de temps la comptabilité y passe chaque mois, puis le chiffrer ensemble avec le calculateur. Le tableur est gratuit, le temps passé ne l'est pas."],
+ ["« Ce n'est pas le bon moment. »","Comprendre ce qui occupe l'équipe maintenant, et proposer un démarrage sur une seule équipe ou une seule agence pour limiter l'effort."],
+ ["« C'est trop cher. »","Revenir au coût actuel (temps de saisie et de contrôle) et au délai de rentabilité. Proposer un engagement mensuel plutôt qu'annuel si besoin."],
+ ["« Nos collaborateurs n'utiliseront pas un outil de plus. »","Montrer la photo du justificatif sur mobile en 30 secondes, et proposer un pilote de 30 jours avec mesure de l'adoption."]
+];
+const QS=[
+ "Comment se passe aujourd'hui une note de frais, de la dépense au remboursement ?",
+ "Combien de temps la comptabilité y consacre-t-elle chaque mois ?",
+ "Qu'est-ce qui coince le plus : la saisie, le contrôle, les délais de remboursement ?",
+ "Qui serait impliqué dans la décision, et comment se prend-elle chez vous ?",
+ "Avez-vous une échéance (clôture, nouvel outil, croissance) qui rend le sujet urgent ?",
+ "Qu'est-ce qui ferait de ce projet une réussite dans 6 mois ?"
+];
+const ROIF=[['users','Collaborateurs qui avancent des frais',''],['notes','Notes de frais par collaborateur et par mois',''],['min','Minutes par note pour le collaborateur',''],['ctrl','Minutes de contrôle et saisie par note (compta)',''],['rate','Coût horaire chargé moyen','€'],['price','Prix Kalyo par utilisateur et par mois','€']];
+const CHECKS=[['pain','Les difficultés actuelles ont été confirmées'],['roi','Le calcul de ROI a été validé avec le client'],['pilot','Le client est intéressé par un pilote'],['decider','Le décideur sera présent au prochain échange']];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>Math.round(n).toLocaleString('fr-FR')+' €';
+let cur=ACC[0],roi={...cur.roi},chk={};
+
+function calc(){
+ const n=roi.users*roi.notes*12;
+ const hoursNow=n*(roi.min+roi.ctrl)/60;
+ const saved=hoursNow*.7;
+ const gain=saved*roi.rate;
+ const cost=roi.users*roi.price*12;
+ const net=gain-cost;
+ const pay=gain>0?cost/(gain/12):Infinity;
+ return{n,hoursNow,saved,gain,cost,net,pay}}
+
+function renderAccounts(){
+ $('accounts').innerHTML=ACC.map(a=>`<button class="acc ${a===cur?'on':''}" data-id="${a.id}"><b>${esc(a.co)}</b><span>${a.sector} · ${a.size} salariés · ${a.city}</span></button>`).join('');
+ $('accounts').querySelectorAll('.acc').forEach(b=>b.onclick=()=>{cur=ACC.find(a=>a.id===b.dataset.id);roi={...cur.roi};chk={};render()})}
+
+function renderBrief(){
+ $('brief').innerHTML=`<h2>2 · Fiche rendez-vous · ${esc(cur.co)}</h2>
+ <p style="margin:0">${esc(cur.ctx)}</p>
+ <h3>Signaux récents</h3>${cur.signals.map(s=>`<span class="sig">${esc(s)}</span>`).join('')}
+ <h3>Difficultés probables (hypothèses à vérifier)</h3><ul>${cur.pains.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
+ <h3>Interlocuteurs</h3>
+ <table class="people"><tr><th>Nom</th><th>Rôle</th><th>Dans la décision</th><th>À retenir</th></tr>${cur.people.map(p=>`<tr><td><b>${esc(p[0])}</b></td><td>${esc(p[1])}</td><td>${esc(p[2])}</td><td>${esc(p[3])}</td></tr>`).join('')}</table>
+ <h3>Accroche d'ouverture</h3><p style="margin:0">« J'ai vu ${esc(cur.hook)}. Souvent, à ce moment-là, la gestion des notes de frais devient un vrai sujet : est-ce le cas chez vous ? »</p>`}
+
+function renderDisco(){
+ $('disco').innerHTML=`<h2>3 · Découverte et objections</h2>
+ <h3>Questions de découverte</h3><ol style="margin:4px 0;padding-left:20px">${QS.map(q=>`<li>${esc(q)}</li>`).join('')}</ol>
+ <h3>Objections probables et réponses</h3>${OBJ.map(o=>`<details class="obj"><summary>${esc(o[0])}</summary><p>${esc(o[1])}</p></details>`).join('')}
+ <p class="note">Objectif du rendez-vous : valider les difficultés, chiffrer le gain avec le client et obtenir une prochaine étape datée (pilote ou rendez-vous avec le décideur).</p>`}
+
+function renderRoiForm(){
+ $('roiForm').innerHTML=ROIF.map(([k,l,u])=>`<label class="f">${l}${u?' ('+u+')':''}<input type="number" min="0" step="1" data-k="${k}" value="${roi[k]}"></label>`).join('');
+ $('roiForm').querySelectorAll('input').forEach(i=>i.oninput=()=>{const v=parseFloat(i.value);roi[i.dataset.k]=isFinite(v)&&v>=0?v:0;renderRoi();renderMail()})}
+function renderRoi(){
+ const r=calc();
+ $('roiRes').innerHTML=`<div><small>Notes de frais par an</small><b>${r.n.toLocaleString('fr-FR')}</b></div>
+ <div><small>Heures passées aujourd'hui</small><b>${Math.round(r.hoursNow).toLocaleString('fr-FR')} h</b></div>
+ <div class="good"><small>Gain de temps estimé (70 %)</small><b>${eur(r.gain)}</b></div>
+ <div><small>Coût annuel de Kalyo</small><b>${eur(r.cost)}</b></div>
+ <div class="${r.net>0?'good':''}"><small>Gain net par an</small><b>${eur(r.net)}</b></div>
+ <div class="${r.pay<=12?'good':''}"><small>Rentabilisé en</small><b>${isFinite(r.pay)?(r.pay<1?'moins d\'1 mois':Math.ceil(r.pay)+' mois'):'—'}</b></div>`;
+ $('roiNote').textContent=`Hypothèse : l'outil réduit de 70 % le temps passé sur chaque note (photo du justificatif, saisie automatique, contrôle facilité). C'est une estimation à valider avec le client, pas une promesse.${r.net<=0?' Ici, le gain ne couvre pas le coût : mieux vaut le dire au client et revoir le périmètre que forcer la vente.':''}`}
+
+function renderChecks(){
+ $('checks').innerHTML=CHECKS.map(([k,l])=>`<label class="chk"><input type="checkbox" data-k="${k}" ${chk[k]?'checked':''}>${l}</label>`).join('');
+ $('checks').querySelectorAll('input').forEach(i=>i.onchange=()=>{chk[i.dataset.k]=i.checked;renderMail()})}
+
+function renderMail(){
+ const r=calc(),p=cur.people[0],first=p[0].split(' ')[0];
+ let t=`Objet : ${cur.co} × Kalyo · suite à notre échange\n\nBonjour ${first},\n\nMerci pour votre temps aujourd'hui.`;
+ if(chk.pain)t+=` Je retiens en particulier ces points : ${cur.pains.slice(0,2).map(x=>x.charAt(0).toLowerCase()+x.slice(1)).join(' ; ')}.`;
+ else t+=` Comme convenu, je reviens vers vous pour confirmer avec votre équipe les difficultés que nous avons évoquées.`;
+ if(chk.roi)t+=`\n\nAvec vos chiffres, nous avons estimé ensemble un gain d'environ ${eur(r.gain)} par an pour un coût de ${eur(r.cost)}, soit un outil rentabilisé en ${isFinite(r.pay)?(r.pay<1?'moins d\'un mois':Math.ceil(r.pay)+' mois'):'plus d\'un an'}. Je vous joins le détail du calcul.`;
+ else t+=`\n\nJe vous propose de compléter ensemble le calcul du gain de temps avec vos chiffres réels lors de notre prochain échange.`;
+ if(chk.pilot)t+=`\n\nPour la suite, je vous propose un pilote de 30 jours sur une équipe, avec un point de mesure à la fin (temps gagné, adoption par les collaborateurs).`;
+ if(chk.decider)t+=` Je propose d'organiser ce point avec vous${cur.people[1]?' et '+cur.people[1][0]:''}, pour que chacun puisse donner son avis.`;
+ t+=`\n\nSeriez-vous disponible la semaine prochaine pour ${chk.pilot?'lancer le pilote':'en reparler'} ? Je vous propose mardi ou jeudi, à l'horaire qui vous convient.\n\nBien à vous,\n[Votre prénom]\nKalyo`;
+ $('mail').value=t}
+
+function render(){renderAccounts();renderBrief();renderDisco();renderRoiForm();renderRoi();renderChecks();renderMail()}
+let ft;function flash(t){$('msg').textContent=t;clearTimeout(ft);ft=setTimeout(()=>$('msg').textContent='',2500)}
+$('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText($('mail').value):Promise.reject()).then(()=>flash('E-mail copié : relisez-le avant envoi'),()=>flash('Copie impossible dans ce navigateur'))};
+$('regen').onclick=()=>{renderMail();flash('Brouillon régénéré')};
+render();
+</script>
+</body>
+</html>
