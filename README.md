@@ -1,6 +1,6 @@
 # Prépa RDV & ROI : préparer un rendez-vous commercial
 
-**Démo en ligne : https://chaimaaatahiri1-123.github.io/demo-rdv-roi-ia/**
+**Démo en ligne : https://chaimaa-tahiri.github.io/demo-rdv-roi-ia/**
 
 Un assistant pour préparer un rendez-vous de prospection en 10 minutes, chiffrer la valeur pour le client et envoyer un suivi personnalisé.
 
@@ -28,4 +28,4 @@ Une seule page HTML, CSS et JavaScript, sans serveur.
 
 ---
 
-Réalisé par **Chaimaa Tahiri**, étudiante en MSc Management, conseil en transformation digitale et IA (INSEEC Business School) · [LinkedIn](https://www.linkedin.com/in/chaimaa-tahiri) · Autres démos : [service client augmenté par l'IA](https://chaimaaatahiri1-123.github.io/demo-sav-ia/) · [cadrage de cas d'usage IA](https://chaimaaatahiri1-123.github.io/demo-cadrage-ia/) · [Smart Compta](https://chaimaaatahiri1-123.github.io/demo-compta-ia/) · [chatbot de service client](https://chaimaaatahiri1-123.github.io/demo-chatbot-ia/) · [stratégie GEO](https://chaimaaatahiri1-123.github.io/demo-geo-ia/) · [Pipeline Pilot](https://chaimaaatahiri1-123.github.io/demo-pipeline-ia/)
+Réalisé par **Chaimaa Tahiri**, étudiante en MSc Management, conseil en transformation digitale et IA (INSEEC Business School) · [LinkedIn](https://www.linkedin.com/in/chaimaa-tahiri) · Autres démos : [service client augmenté par l'IA](https://chaimaa-tahiri.github.io/demo-sav-ia/) · [cadrage de cas d'usage IA](https://chaimaa-tahiri.github.io/demo-cadrage-ia/) · [Smart Compta](https://chaimaa-tahiri.github.io/demo-compta-ia/) · [chatbot de service client](https://chaimaa-tahiri.github.io/demo-chatbot-ia/) · [stratégie GEO](https://chaimaa-tahiri.github.io/demo-geo-ia/) · [Pipeline Pilot](https://chaimaa-tahiri.github.io/demo-pipeline-ia/)
